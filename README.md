@@ -17,4 +17,4 @@ Server 1 (37.27.80.77) serves this repo straight from `/home/workflowsetup` thro
 ## Config
 
 - Booking link: Google Calendar appointment page, used in the three "Book a call" buttons
-- Contact email: footer
+- Contact email: info@workflowsetup.ca in the footer (forwards to Gmail through WHC)
