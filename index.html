@@ -62,6 +62,8 @@
   .hero .grid { display: grid; gap: 36px; align-items: center; }
   @media (min-width: 860px) { .hero .grid { grid-template-columns: 1.05fr 0.95fr; } }
   .hero .lead { font-size: 1.15rem; color: var(--quiet); max-width: 34ch; margin: 20px 0 26px; }
+  .hero-note { margin: 14px 0 0; color: var(--quiet); font-size: 15px; max-width: 46ch; }
+  .hero-note + .hero-note { margin-top: 6px; }
   .me { display: flex; align-items: center; gap: 12px; margin-top: 22px; color: var(--quiet); font-size: 15px; }
   .avatar {
     width: 48px; height: 48px; border-radius: 50%; flex: none; object-fit: cover;
@@ -156,6 +158,8 @@
   .cta h2 { color: #fff; }
   .cta p { color: #c9d1e4; max-width: 46ch; }
   .cta .btn { background: #fff; color: var(--ink); box-shadow: none; }
+  .cta a:not(.btn) { color: #fff; }
+  .cta .after-btn { margin: 18px 0 0; }
 
   footer { padding: 26px 0; color: var(--quiet); font-size: 15px; }
 
@@ -189,6 +193,8 @@
         <h1>Pick the chore that eats your week. I'll automate it in two weeks.</h1>
         <p class="lead">One workflow, built with AI on your own Google or Microsoft accounts. $2,500 flat. When I'm done, you own it.</p>
         <a class="btn" id="hero-btn" href="https://calendar.app.google/CxNvek78YZnGp8gbA">Book a free 30 minute call</a>
+        <p class="hero-note">Not ready to book? Email me at <a href="mailto:info@workflowsetup.ca">info@workflowsetup.ca</a></p>
+        <p class="hero-note">Best fit: a 5 to 50 person business where email, forms and paperwork eat someone's day, every day.</p>
         <div class="me">
           <img class="avatar" src="shane-sm.jpg" width="48" height="48" alt="Shane Bennett">
           <span>You talk to me, Shane. No sales team. Toronto and the GTA.</span>
@@ -282,9 +288,9 @@
           <p>CAD, flat. Half to book, half at handoff. Tool and AI costs go on your own accounts.</p>
         </div>
         <div class="price-block founding">
-          <span class="who">First two clients</span>
+          <span class="who">Founding clients, two spots</span>
           <div class="price">$1,500</div>
-          <p>Same package. In return I write it up as a case study (with your OK) and ask for a short testimonial.</p>
+          <p>I'm building my first case studies, so the first two clients get $1,000 off the same package. In return I write it up as a case study (with your OK) and ask for a short testimonial. Once both spots are gone, it's $2,500.</p>
         </div>
       </div>
       <p style="margin-top:20px;color:var(--quiet)">Want me to keep an eye on it after? There's an optional care plan at $250 a month: small tweaks, monitoring, one change a month.</p>
@@ -297,7 +303,8 @@
       <div>
         <h2>Who I am</h2>
         <p>I'm Shane. I've been building software and running engineering teams for 15+ years. At Tenstorrent I led a team of 8 engineers shipping production AI (RAG pipelines, LLM deployment, model serving).</p>
-        <p>Now I'm doing the same kind of work for small businesses here in the GTA, just smaller and faster. If you want to see some of what I build, <a href="https://tmcdonald.ca:3002">LetsMCP</a> and <a href="http://37.27.80.77:3003">JobOS</a> are two proof of concept tools I wrote and run myself.</p>
+        <p>Now I'm doing the same kind of work for small businesses here in the GTA, just smaller and faster. If you want to see some of what I build, <a href="https://tmcdonald.ca:3002">LetsMCP</a> is a live proof of concept tool I wrote and run myself, and JobOS, a job search workspace, is another one.</p>
+        <p><a href="https://www.linkedin.com/in/shanebennett1979">More about me on LinkedIn.</a></p>
       </div>
     </div>
   </section>
@@ -318,12 +325,13 @@
       <h2>Got a chore in mind?</h2>
       <p>30 minutes, no charge. Worst case you leave with a better idea of what's worth automating.</p>
       <a class="btn" href="https://calendar.app.google/CxNvek78YZnGp8gbA">Book a call</a>
+      <p class="after-btn">Rather write first? <a href="mailto:info@workflowsetup.ca">info@workflowsetup.ca</a>, or find me on <a href="https://www.linkedin.com/in/shanebennett1979">LinkedIn</a>.</p>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Shane Bennett, Toronto. <a href="mailto:info@workflowsetup.ca">info@workflowsetup.ca</a></div>
+  <div class="wrap">Shane Bennett, Toronto. <a href="mailto:info@workflowsetup.ca">info@workflowsetup.ca</a> · <a href="https://www.linkedin.com/in/shanebennett1979">LinkedIn</a></div>
 </footer>
 
 <div class="bar">
